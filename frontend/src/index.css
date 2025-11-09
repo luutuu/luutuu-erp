@@ -1,0 +1,91 @@
+/* Reset.css - A basic CSS reset template */
+* {
+  font-family: -apple-system,BlinkMacSystemFont, 'Segoe UI',Roboto,'Helvetica Neue',Arial,'Noto Sans',sans-serif,'Apple Color Emoji','Segoe UI Emoji','Segoe UI Symbol','Noto Color Emoji';
+  font-weight: 700 !important;
+}
+html, body {
+  width: 100%;
+  height: 100%;
+}
+::-webkit-scrollbar {
+  width: 7px;
+}
+::-webkit-scrollbar-track {
+  background-color: transparent;
+}
+::-webkit-scrollbar-thumb {
+  border: 0 none;
+  background: rgba(0, 0, 0, .2);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, .3);
+}
+#root {
+  width: 100%;
+  height: 100%;
+}
+
+
+.ant-menu .ant-menu-item .anticon {
+  font-size: 16px;
+}
+.ant-menu .ant-menu-title-content {
+  font-weight: bold;
+}
+.ant-menu-inline-collapsed .ant-menu-item, .ant-menu-inline-collapsed .ant-menu-submenu .ant-menu-submenu-title {
+  height: 70px;
+  line-height: 70px;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.ant-menu-inline-collapsed .ant-menu-item .anticon, .ant-menu-inline-collapsed .ant-menu-submenu .ant-menu-submenu-title .anticon {
+  font-size: 28px;
+}
+.ant-menu-inline-collapsed .ant-menu-title-content {
+  display: none !important;
+}
+
+
+
+.hover-block {
+  box-shadow: rgb(0 0 0 / 5%) 1px 0px 8px 0px;
+  border-radius: 8px;
+  transition: all .2s;
+}
+.hover-block:hover {
+  box-shadow: rgb(0 0 0 / 8%) 1px 0px 8px 0px;
+}
+
+.table-search {
+  width: 100%;
+  padding: 24px;
+  padding-bottom: 0;
+  box-shadow: rgb(0 0 0 / 5%) 1px 0px 8px 0px;
+  border-radius: 8px;
+  transition: all .2s;
+}
+.table-search:hover {
+  box-shadow: rgb(0 0 0 / 8%) 1px 0px 8px 0px;
+}
+.table-search .ant-form-item {
+  margin-bottom: 24px;
+}
+.table-search button {
+  margin-left: 16px;
+  margin-bottom: 24px;
+}
+.table-content {
+  padding: 24px;
+  margin-top: 24px;
+  box-shadow: rgb(0 0 0 / 5%) 1px 0px 8px 0px;
+  border-radius: 8px;
+  transition: all .2s;
+}
+.table-content:hover {
+  box-shadow: rgb(0 0 0 / 8%) 1px 0px 8px 0px;
+}

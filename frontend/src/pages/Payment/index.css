@@ -1,0 +1,13 @@
+.read-payment-body .custom-drawer-body {
+  padding: 0;
+}
+.read-payment-body .payment-detail {
+  padding: 24px;
+}
+.read-payment-body .pdf-container {
+  background: #828282;
+  padding: 24px 0 !important;
+}
+.pdf-container {
+  height: 100%;
+}

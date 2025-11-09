@@ -1,0 +1,13 @@
+node_modules
+dist
+.git
+.gitignore
+README.md
+Dockerfile
+.dockerignore
+*.md
+*.log
+coverage
+.nyc_output
+.tmp
+node_modules/

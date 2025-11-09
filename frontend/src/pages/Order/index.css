@@ -1,0 +1,16 @@
+.form-list-container {
+  padding: 12px;
+  background-color: #fcfcfc;
+  border: 1px dashed #d9d9d9;
+}
+
+.read-order-body .custom-drawer-body {
+  padding: 0;
+}
+.read-order-body .order-detail {
+  padding: 24px;
+}
+.read-order-body .pdf-container {
+  background: #828282;
+  padding: 24px 0 !important;
+}

@@ -1,0 +1,51 @@
+{
+  "name": "luutuu-erp-frontend",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "eslint .",
+    "lint:fix": "eslint --fix \"**/*.{ts,tsx}\"",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@ant-design/icons": "^6.0.0",
+    "@ant-design/v5-patch-for-react-19": "^1.0.3",
+    "@reduxjs/toolkit": "^2.6.1",
+    "@types/ali-oss": "^6.16.11",
+    "@types/node": "^22.14.1",
+    "ali-oss": "^6.23.0",
+    "antd": "^5.24.6",
+    "axios": "^1.8.4",
+    "dayjs": "^1.11.13",
+    "decimal.js": "^10.5.0",
+    "echarts": "^5.6.0",
+    "html2pdf.js": "^0.10.3",
+    "qrcode.react": "^4.2.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-quill": "^2.0.0",
+    "react-redux": "^9.2.0",
+    "react-router": "^7.5.0",
+    "redux": "^5.0.1",
+    "reselect": "^5.1.1",
+    "shortid": "^2.2.17"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.21.0",
+    "@types/html2pdf.js": "^0.10.0",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "@vitejs/plugin-react": "^4.3.4",
+    "eslint": "^9.21.0",
+    "eslint-plugin-react-hooks": "^5.1.0",
+    "eslint-plugin-react-refresh": "^0.4.19",
+    "globals": "^15.15.0",
+    "prettier": "^3.5.3",
+    "typescript": "~5.7.2",
+    "typescript-eslint": "^8.24.1",
+    "vite": "^6.2.0"
+  }
+}

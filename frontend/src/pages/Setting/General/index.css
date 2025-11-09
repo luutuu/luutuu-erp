@@ -1,0 +1,19 @@
+
+.setting-module {
+  padding: 32px;
+  /* border: 1px solid #ccc; */
+  margin-bottom: 32px;
+}
+
+.category-item .ant-menu-title-content {
+  display: flex;
+  justify-content: space-between;
+}
+
+.category-item .category-item-action {
+  opacity: 0;
+  transition: all .2s;
+}
+.category-item:hover .category-item-action {
+  opacity: 1;
+}

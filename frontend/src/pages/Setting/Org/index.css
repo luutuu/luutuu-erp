@@ -1,0 +1,13 @@
+
+
+.tag-area {
+  background-color: rgba(0, 0, 0, 0.04);
+  margin: 12px 0;
+  padding: 12px;
+  border-radius: 4px;
+  transition: all .3s;
+}
+.tag-area:hover {
+  background-color: rgba(0, 0, 0, 0.03);
+  box-shadow: rgb(0 0 0 / 20%) 0px 0px 4px 0px;
+}

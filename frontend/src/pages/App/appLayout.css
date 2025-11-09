@@ -1,0 +1,306 @@
+.app-layout-sider {
+  padding-top: 12px;
+  box-shadow: rgb(0 0 0 / 10%) 1px 0px 8px 0px;
+  height: 100%;
+  position: relative;
+  z-index: 2;
+  overflow: hidden;
+}
+.app-layout-sider .ant-layout-sider-children {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.flex-container-center {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.app-layout-sider .ant-layout-sider-children > .ant-menu {
+  flex: 1;
+  overflow: auto;
+  height: 100%;
+  padding-top: 24px;
+  border-right: 0px none;
+}
+#app-layout-container {
+  background: #fff;
+  height: '100%';
+  position: relative;
+  padding-top: 40px;
+}
+.app-layout-container-root {
+  height: 100%;
+  overflow: auto;
+}
+.app-layout-content-header {
+  position: absolute;
+  left: 0;
+  top: 0;
+  right: 0;
+  z-index: 2;
+}
+
+.app-layout-header {
+  flex-shrink: 0;
+  padding: 0px;
+  background-color: rgb(255, 255, 255);
+  position: relative;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.app-layout-header-logo-text {
+  height: 50px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0;
+  vertical-align: baseline;
+  position: relative;
+  max-width: 100%;
+}
+.app-layout-header-logo-text p {
+  margin: 0;
+  font-size: 16px;
+  color: rgba(0, 0, 0, 0.6);
+  position: absolute;
+  left: 120px;
+  line-height: 16px;
+  top: 34px;
+  font-weight: normal;
+  font-style: italic;
+}
+.app-layout-header-logo-text img {
+  height: 50px;
+  object-fit: cover;
+}
+.app-layout-content-header {
+  background-color: #fff;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  padding: 0;
+  height: 40px;
+  line-height: 40px;
+  background: #f3f3f3;
+}
+.app-layout-content-header h2 {
+  margin: 0;
+  font-size: 24px;
+}
+.app-layout-content-header * {
+  line-height: unset;
+}
+.header-avatar {
+  flex-shrink: 0;
+}
+.user-avatar {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  padding: 0 12px;
+}
+
+.layout-header-tabs {
+  flex: 1 1 auto;
+  height: 100%;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: end;
+  overflow: hidden;
+  position: relative;
+}
+.layout-header-tabs .tab-list {
+  flex: 1 1 auto;
+  overflow: hidden;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: end;
+}
+.layout-header-tabs.scroll {
+  position: relative;
+  overflow: hidden;
+  -webkit-overflow-scrolling: touch;
+}
+.layout-header-tabs.scroll.shadow::after {
+  position: absolute;
+  content: '';
+  display: block;
+  z-index: 10;
+  right: 0;
+  bottom: 0;
+  top: 0;
+  width: 1px;
+  box-shadow: 0px 0px 9px 1px rgba(0, 0, 0, 0.4);
+}
+.layout-header-tabs.scroll.shadow::before {
+  position: absolute;
+  content: '';
+  display: block;
+  z-index: 10;
+  left: 0;
+  bottom: 0;
+  top: 0;
+  width: 1px;
+  box-shadow: 0px 0px 9px 1px rgba(0, 0, 0, 0.2);
+}
+.layout-header-tabs.scroll .scroll-bar {
+  position: absolute;
+  content: '';
+  display: none;
+  bottom: 0;
+  height: 4px;
+  border-radius: 2px;
+  z-index: 9999;
+  background-color: rgba(0, 0, 0, 0.1);
+  min-width: 20px;
+  /* transition: left 0.2s ease, width 0.2s ease; */
+  pointer-events: auto;
+  user-select: none;
+  cursor: pointer;
+}
+/* .layout-header-tabs.scroll .scroll-bar:hover, .layout-header-tabs.scroll .scroll-bar:active {
+  height: 6px;
+  background-color: rgba(0, 0, 0, .2);
+} */
+.layout-header-tabs:hover .scroll-bar,
+.layout-header-tabs.scroll .scroll-bar:active {
+  display: block;
+}
+
+.tab-item {
+  width: 130px;
+  padding-bottom: 4px;
+  border-radius: 6px 6px 0 0;
+  margin: 0 2px;
+  position: relative;
+  transition: all 0.2s;
+  cursor: pointer;
+  overflow: visible;
+  flex-shrink: 0;
+}
+.tab-item:not(:first-child):not(.active)::before {
+  content: '';
+  position: absolute;
+  display: block;
+  font-size: 0;
+  left: -2.5px;
+  top: 50%;
+  width: 0;
+  height: 14px;
+  margin-top: -8px;
+  box-sizing: border-box;
+  z-index: 10;
+  border-radius: 1px;
+  border: 1px solid #dfdfdf;
+}
+.tab-item:not(.active):hover::before,
+.tab-item.active + .tab-item::before,
+.tab-item:not(.active):hover + .tab-item:not(.active)::before {
+  display: none;
+}
+.tab-item:first-child {
+  margin-left: 8px;
+}
+.tab-item:last-child {
+  margin-right: 8px;
+}
+.tab-item.active {
+  background-color: #fff;
+  box-shadow: rgb(0 0 0 / 8%) 0px -6px 8px 0px;
+}
+.tab-item.active::after {
+  content: '';
+  position: absolute;
+  left: -6px;
+  bottom: 0;
+  width: 6px;
+  height: 6px;
+  background: radial-gradient(circle at 0% 0%, transparent 6px, #fff 0);
+}
+.tab-item.active::before {
+  content: '';
+  position: absolute;
+  right: -6px;
+  bottom: 0;
+  width: 6px;
+  height: 6px;
+  background: radial-gradient(circle at 100% 0%, transparent 6px, #fff 0);
+}
+.tab-item-inner {
+  height: 30px;
+  font-size: 14px;
+  line-height: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 10px;
+  overflow: hidden;
+  position: relative;
+  transition: all 0.2s;
+  border-radius: 6px;
+}
+.tab-item:not(.active) .tab-item-inner:hover {
+  background-color: #fff;
+  box-shadow: rgb(0 0 0 / 8%) 0px -6px 8px 0px;
+}
+.tab-item-inner::after {
+  display: block;
+  position: absolute;
+  content: '';
+  bottom: 0;
+  right: 0;
+  width: 60px;
+  height: 100%;
+  background: linear-gradient(90deg, transparent 0, #f3f3f3 55%);
+  border-top-right-radius: 6px;
+}
+
+.tab-item.active .tab-item-inner::after,
+.tab-item:not(.active) .tab-item-inner:hover::after {
+  background: linear-gradient(90deg, transparent 0, #fff 55%);
+}
+
+.tab-item-inner .inner-title {
+  white-space: nowrap;
+  word-break: keep-all;
+}
+.tab-item-inner .inner-close {
+  position: absolute;
+  display: inline-flex;
+  align-items: center;
+  height: 100%;
+  right: 8px;
+  top: 0;
+  z-index: 10;
+  font-size: 0px;
+  line-height: 0px;
+}
+.tab-item-inner .inner-close .close-icon svg {
+  font-size: 10px;
+  line-height: 10px;
+}
+.tab-item-inner .inner-close .close-icon {
+  transition: all 0.1s;
+  display: inline-block;
+  border-radius: 9px;
+  padding: 4px;
+}
+.tab-item-inner .inner-close .close-icon:hover {
+  background-color: rgb(0 0 0 / 10%);
+}
+
+._root_container > div,
+._root_container > main {
+  padding: 24px;
+}

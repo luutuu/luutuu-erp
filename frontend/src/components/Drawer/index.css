@@ -1,0 +1,9 @@
+
+.custom-antd-drawer .ant-drawer-body {
+  padding: 0;
+}
+.custom-drawer-body {
+  height: 100%;
+  padding: 24px;
+  overflow: auto;
+}
