@@ -39,7 +39,52 @@
 1. 克隆项目代码
 2. 确保您的 Nodejs 环境依赖(Node.js >= v22)
 3. 进入后端文件夹并下载依赖（推荐使用 yarn）
-4. 查看.env 文件，确定引用的 env file 为 .env.test 或指定环境
+4. 新增并修改 .env 和 .env.test
+
+```
+# .env file
+NODE_ENV="test"
+APP_NAME="lotso_ace"
+PORT = 3070
+```
+
+```
+# .env.test file
+
+# The URL for the MongoDB database
+NEST_MONGODB_URL=""
+
+# The URL for the Json Web Token (JWT) secret key used for authentication
+# This should be a long, random string to ensure security
+NEST_JWT_SECRET= ""
+
+# The Redis config, used for app session management
+NEST_REDIS_HOST=""
+NEST_REDIS_PORT=""
+NEST_REDIS_PASSWORD=""
+NEST_REDIS_DB=""
+
+# The OSS configuration for file storage
+NEST_OSS_ACCESSKEY_ID=""
+NEST_OSS_ACCESSKEY_SECRET=""
+NEST_OSS_EXPIRE_TIME=""
+NEST_OSS_BUCKET=""
+NEST_OSS_REGION=""
+NEST_OSS_ENDPOINT=""
+NEST_OSS_RAM_ROLE_ARN=""
+NEST_OSS_RAM_ROLE_NAME=""
+NEST_ALIYUN_SMS_ACCESS_KEY_ID=""
+NEST_ALIYUN_SMS_ACCESS_KEY_SECRET=""
+
+# The email configuration for sending emails
+NEST_EMAIL_HOST=""
+NEST_EMAIL_PORT=""
+NEST_EMAIL_USER=""
+NEST_EMAIL_PASSWORD=""
+NEST_EMAIL_FROM=""
+
+```
+
 5. 查看并修改 .env.test 文件，在文件中应包含 Mongodb、Redis 等地址与配置信息
 6. 尝试运行并 Debug `npm run start:debug`
 7. 进入前端文件夹并下载依赖（推荐使用 yarn）
