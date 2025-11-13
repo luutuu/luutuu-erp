@@ -20,6 +20,9 @@ import * as winston from 'winston';
 import { ThrottlerGuard, ThrottlerModule } from '@nestjs/throttler';
 import { APP_GUARD } from '@nestjs/core';
 import { JwtModule } from '@nestjs/jwt';
+import { config } from 'dotenv';
+
+config({ path: path.resolve(__dirname, '../.env') });
 
 @Module({
   imports: [

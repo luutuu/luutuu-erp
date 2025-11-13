@@ -1,7 +1,6 @@
 import { createBrowserRouter, RouteObject, Navigate } from 'react-router';
 import NotFound from '../pages/App/NotFound';
-import { lazy, Suspense } from 'react';
-import { LazyImport } from '../components/LazyImport';
+import { ComponentType, lazy, LazyExoticComponent, Suspense } from 'react';
 import {
   AccountBookOutlined,
   AppstoreAddOutlined,
@@ -20,6 +19,16 @@ import {
 import ToRedirect from './ToRedirect';
 import { onAppBeforeEnterLoader } from './utils';
 import PageLoader from '@/components/PageLoader';
+
+let _suspenseKey = 0;
+export const LazyImport: React.FC<{ lazy: LazyExoticComponent<ComponentType> }> = ({ lazy: Component }) => {
+  _suspenseKey++;
+  return (
+    <Suspense key={_suspenseKey} fallback={<PageLoader />}>
+      <Component />
+    </Suspense>
+  );
+};
 
 export const appRouters: RouteObject[] = [
   {
